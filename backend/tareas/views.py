@@ -8,7 +8,7 @@ from .serializers import TareaSerializer
 class TareaListView(APIView):
     def get(self, request):
         tareas = Tarea.objects.all()
-        serializer = TareaSerializer(tareas)
+        serializer = TareaSerializer(tareas, many=True)
         return Response(serializer.data)
 
     def post(self, request):
