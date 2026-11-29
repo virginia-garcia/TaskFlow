@@ -1,10 +1,10 @@
 // tarea-list.component.ts
-import { Component, OnInit } from '@angular/core';
-import { TareaService } from '../tarea.service';
+import { Component, OnInit } from "@angular/core";
+import { TareaService } from "../tarea.service";
 
 @Component({
-  selector: 'app-tarea-list',
-  templateUrl: './tarea-list.component.html'
+  selector: "app-tarea-list",
+  templateUrl: "./tarea-list.component.html",
 })
 export class TareaListComponent implements OnInit {
   tareas: any[] = [];
@@ -12,8 +12,8 @@ export class TareaListComponent implements OnInit {
   constructor(private tareaService: TareaService) {}
 
   ngOnInit(): void {
-    this.tareaService.getTareas().subscribe(data => {
-      this.tarea = data;
+    this.tareaService.getTareas().subscribe((data) => {
+      this.tareas = data;
     });
   }
 }
