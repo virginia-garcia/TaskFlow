@@ -60,7 +60,7 @@ metodología, roles, flujo de trabajo con Git, Definition of Done.
 mysql -u root -p < database/taskflow.sql
 ```
 
-### 2. Backend (http://localhost:8000)
+### 2. Backend 
 
 ```bash
 cd backend
@@ -71,7 +71,7 @@ python manage.py migrate --fake-initial
 python manage.py runserver
 ```
 
-### 3. Frontend (http://localhost:4200)
+### 3. Frontend 
 
 ```bash
 cd frontend
