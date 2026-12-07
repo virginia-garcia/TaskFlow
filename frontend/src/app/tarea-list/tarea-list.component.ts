@@ -10,6 +10,7 @@ import { Tarea } from '../tarea.model';
   standalone: true,
   imports: [CommonModule, FormsModule],
   templateUrl: './tarea-list.component.html',
+  styleUrl: './tarea-list.component.css',
 })
 export class TareaListComponent implements OnInit {
   tareas: Tarea[] = [];
