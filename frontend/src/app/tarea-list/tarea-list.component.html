@@ -22,17 +22,21 @@
     Cancelar
   </button>
 </form>
-<!-- Listado -->
 <ul>
   <li *ngFor="let tarea of tareas">
-    {{ tarea.titulo }} - {{ tarea.completada ? "Completada" : "Pendiente" }}
+    <span
+      >{{ tarea.titulo }} -
+      {{ tarea.completada ? "Completada" : "Pendiente" }}</span
+    >
 
-    <button (click)="cambiarEstado(tarea)">
-      {{ tarea.completada ? "Desmarcar" : "Completar" }}
-    </button>
+    <div class="botones">
+      <button (click)="cambiarEstado(tarea)">
+        {{ tarea.completada ? "Desmarcar" : "Completar" }}
+      </button>
 
-    <button (click)="editar(tarea)">Editar</button>
+      <button (click)="editar(tarea)">Editar</button>
 
-    <button (click)="eliminar(tarea.id!)">Eliminar</button>
+      <button (click)="eliminar(tarea.id!)">Eliminar</button>
+    </div>
   </li>
 </ul>
