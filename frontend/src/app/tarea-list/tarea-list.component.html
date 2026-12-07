@@ -24,10 +24,12 @@
 </form>
 <ul>
   <li *ngFor="let tarea of tareas">
-    <span
-      >{{ tarea.titulo }} -
-      {{ tarea.completada ? "Completada" : "Pendiente" }}</span
-    >
+    <span>
+      {{ tarea.titulo }} - {{ tarea.completada ? "Completada" : "Pendiente" }}
+      <small class="fecha"
+        >Creada el {{ tarea.fecha_creacion | date: "dd/MM/yyyy" }}</small
+      >
+    </span>
 
     <div class="botones">
       <button (click)="cambiarEstado(tarea)">
