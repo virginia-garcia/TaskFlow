@@ -42,7 +42,14 @@ Ejemplo de tarea:
   "fecha_creacion": "2026-06-01"
 }
 ```
+## Gestión del proyecto
 
+La organización del proyecto está documentada en la **[Wiki](https://github.com/virginia-garcia/TaskFlow/wiki)**:
+metodología, roles, flujo de trabajo con Git, Definition of Done.
+
+- [Issues](https://github.com/virginia-garcia/TaskFlow/issues?q=is%3Aissue)
+- [Milestone: Entrega final](https://github.com/virginia-garcia/TaskFlow/milestones)
+- [Tablero Kanban](https://github.com/users/virginia-garcia/projects/1)
 ## Cómo ejecutar
 
 **Requisitos:** Python 3.11+, MySQL 8, Node.js 20+.
