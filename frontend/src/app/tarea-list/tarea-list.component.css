@@ -68,3 +68,7 @@ li {
     padding: 0.5rem 0.9rem;
   }
 }
+.fecha {
+  display: block;
+  color: #777;
+}
