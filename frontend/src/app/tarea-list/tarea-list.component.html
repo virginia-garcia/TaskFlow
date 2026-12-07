@@ -1,6 +1,38 @@
-<!-- tarea-list.component.html -->
+<form (ngSubmit)="guardar()">
+  <h2>{{ editandoId === null ? "Nueva tarea" : "Editar tarea" }}</h2>
+
+  <input
+    name="titulo"
+    placeholder="Título"
+    [(ngModel)]="tarea.titulo"
+    required
+  />
+
+  <input
+    name="descripcion"
+    placeholder="Descripción"
+    [(ngModel)]="tarea.descripcion"
+  />
+
+  <button type="submit">
+    {{ editandoId === null ? "Agregar" : "Guardar" }}
+  </button>
+
+  <button type="button" *ngIf="editandoId !== null" (click)="limpiar()">
+    Cancelar
+  </button>
+</form>
+<!-- Listado -->
 <ul>
   <li *ngFor="let tarea of tareas">
-    {{ tarea.titulo }} - {{ tarea.completada ? 'Completada' : 'Pendiente' }}
+    {{ tarea.titulo }} - {{ tarea.completada ? "Completada" : "Pendiente" }}
+
+    <button (click)="cambiarEstado(tarea)">
+      {{ tarea.completada ? "Desmarcar" : "Completar" }}
+    </button>
+
+    <button (click)="editar(tarea)">Editar</button>
+
+    <button (click)="eliminar(tarea.id!)">Eliminar</button>
   </li>
 </ul>

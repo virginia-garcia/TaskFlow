@@ -23,7 +23,7 @@ export class TareaService {
     return this.http.put<Tarea>(this.apiUrl + id + '/', tarea);
   }
 
-  eliminarTarea(id: number): Observable<any> {
-    return this.http.delete(this.apiUrl + id + '/');
+  eliminarTarea(id: number): Observable<void> {
+    return this.http.delete<void>(this.apiUrl + id + '/');
   }
 }
